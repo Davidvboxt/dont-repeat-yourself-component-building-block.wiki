@@ -10,6 +10,11 @@ We zijn met het project begonnen door onze website te verdelen uit componenten. 
 
 ## Testen
 
+### progressive enhancement
+Semantische HTML is belangrijk voor de progressieve verbetering. Dit geeft namelijk structuur voor de webpagina. Daarom gebruik ik bijvoorbeeld sections en article om een beschrijving te geven voor het doel en de rol van de inhoud. Semantische HTML helpt zoekmachines, schermlezers en andere ondersteunende technologieën ook bij het begrijpen en navigeren door de webpagina.
+
+### performance
+
 <img width="459" alt="image" src="https://github.com/Davidvboxt/dont-repeat-yourself-component-building-block/assets/112856021/7c01d427-1b24-4625-b9eb-b1846388d30a">
 
 1. De cijfers voor de aantal rollen die er zijn had niet de juiste contrast, wat wel jammer is aangezien dit de huisstijl kleur is. Door dit op te lossen heb ik de kleur veranderd naar zwart.
@@ -19,3 +24,5 @@ We zijn met het project begonnen door onze website te verdelen uit componenten. 
 <img width="457" alt="image" src="https://github.com/Davidvboxt/dont-repeat-yourself-component-building-block/assets/112856021/79635c88-d2e5-4a2d-af51-8b923c7b8d5e">
 
 1. Een manier om de performance sneller te maken is door de beeldformaten PNG of JPEG te veranderen naar WebP en AVIF voor een betere compressie. Dit zorgt namelijk ervoor wat sneller download en minder data verbruikt.
+
+
