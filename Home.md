@@ -10,3 +10,4 @@ We zijn met het project begonnen door onze website te verdelen uit componenten. 
 
 ## Testen
 
+<img width="459" alt="image" src="https://github.com/Davidvboxt/dont-repeat-yourself-component-building-block/assets/112856021/7c01d427-1b24-4625-b9eb-b1846388d30a">
