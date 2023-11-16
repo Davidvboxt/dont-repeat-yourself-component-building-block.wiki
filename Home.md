@@ -15,3 +15,7 @@ We zijn met het project begonnen door onze website te verdelen uit componenten. 
 1. De cijfers voor de aantal rollen die er zijn had niet de juiste contrast, wat wel jammer is aangezien dit de huisstijl kleur is. Door dit op te lossen heb ik de kleur veranderd naar zwart.
 
 2. Ook was ik vergeten om een titel toe toevoegen aan mijn website. Ik heb in de <head> mijn titel "detail page" benoemt.  
+
+<img width="457" alt="image" src="https://github.com/Davidvboxt/dont-repeat-yourself-component-building-block/assets/112856021/79635c88-d2e5-4a2d-af51-8b923c7b8d5e">
+
+1. Een manier om de performance sneller te maken is door de beeldformaten PNG of JPEG te veranderen naar WebP en AVIF voor een betere compressie. Dit zorgt namelijk ervoor wat sneller download en minder data verbruikt.
