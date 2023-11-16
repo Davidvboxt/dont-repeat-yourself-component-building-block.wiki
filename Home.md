@@ -13,3 +13,5 @@ We zijn met het project begonnen door onze website te verdelen uit componenten. 
 <img width="459" alt="image" src="https://github.com/Davidvboxt/dont-repeat-yourself-component-building-block/assets/112856021/7c01d427-1b24-4625-b9eb-b1846388d30a">
 
 1. De cijfers voor de aantal rollen die er zijn had niet de juiste contrast, wat wel jammer is aangezien dit de huisstijl kleur is. Door dit op te lossen heb ik de kleur veranderd naar zwart.
+
+2. Ook was ik vergeten om een titel toe toevoegen aan mijn website. Ik heb in de <head> mijn titel "detail page" benoemt.  
