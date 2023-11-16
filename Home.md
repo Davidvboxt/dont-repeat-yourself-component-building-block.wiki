@@ -28,7 +28,7 @@ Semantische HTML is belangrijk voor de progressieve verbetering. Dit geeft namel
 
 ### W3 Validatie test
 
-Naast het testen op prestaties en teogankelijkheid heb ik ook een validatie test gedaan of mijn html semantisch in orde is. Daar zate nog al wat schoonheids en systeemfouten in.
+Naast het testen op prestaties en teogankelijkheid heb ik ook een validatie test gedaan of mijn html semantisch in orde is. ik kwam erachter dat ik wat aardig aandachtspunten heb.
 
 <img width="1256" alt="image" src="https://github.com/Davidvboxt/dont-repeat-yourself-component-building-block/assets/112856021/d6edaf2b-43aa-469b-82ff-977ed3424bda">
 
