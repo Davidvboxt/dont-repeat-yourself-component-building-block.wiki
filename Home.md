@@ -33,6 +33,10 @@ Semantische HTML is belangrijk voor de progressieve verbetering. Dit geeft namel
 
 1. Een manier om de performance sneller te maken is door de beeldformaten PNG of JPEG te veranderen naar WebP en AVIF voor een betere compressie. Dit zorgt namelijk ervoor wat sneller download en minder data verbruikt.
 
+Ook heb ik mijn website getest op meerdere browers zoals chrome, firefox en edge. 
+
+<img width="1277" alt="image" src="https://github.com/Davidvboxt/dont-repeat-yourself-component-building-block/assets/112856021/993e2cd9-7a37-47d4-b6ba-999538a5e524">
+
 ### W3 Validatie test
 
 Naast het testen op prestaties en teogankelijkheid heb ik ook een validatie test gedaan of mijn html semantisch in orde is. ik kwam erachter dat ik wat aardig aandachtspunten heb.
