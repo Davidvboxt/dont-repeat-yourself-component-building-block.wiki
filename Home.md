@@ -11,6 +11,10 @@ Nu dat ik wist wat mijn component is kon ik verder met het ontwerpen van mijn id
 
 ![schets chart](https://github.com/Davidvboxt/dont-repeat-yourself-component-building-block/assets/112856021/d001893e-84e9-43a1-9587-8650684e22f6)
 
+Ik heb ook de buttons van de rollen component geschets in 3 lagen: html, css en js. Voor het geval mensen geen javascript hebben moet ik hiervoor met een oplossing komen. Omdat dit component erg afhankelijk is van javascript heb ik een manier gevonden om mensen te helpen die hun javascript hebben uitstaan. Namelijk een <noscript> toevoegen die je linkt naar een site die uileg hoe je je javascript weer werkend kan maken.
+
+<img width="865" alt="image" src="https://github.com/Davidvboxt/dont-repeat-yourself-component-building-block/assets/112856021/3f34722d-cbf5-4550-ba4a-737558c6a36a">
+
 ## Bouwen
 
 ## Integreren 
@@ -26,10 +30,6 @@ Semantische HTML is belangrijk voor de progressieve verbetering. Dit geeft namel
 1. De cijfers voor de aantal rollen die er zijn had niet de juiste contrast, wat wel jammer is aangezien dit de huisstijl kleur is. Door dit op te lossen heb ik de kleur veranderd naar zwart.
 
 2. Ook was ik vergeten om een titel toe toevoegen aan mijn website. Ik heb in de <head> mijn titel "detail page" benoemt. 
-
-<img width="865" alt="image" src="https://github.com/Davidvboxt/dont-repeat-yourself-component-building-block/assets/112856021/3f34722d-cbf5-4550-ba4a-737558c6a36a">
-
-Ik heb ook de buttons van de rollen component geschets in 3 lagen: html, css en js. Voor het geval mensen geen javascript hebben moet ik hiervoor met een oplossing komen. Omdat dit component erg afhankelijk is van javascript heb ik een manier gevonden om mensen te helpen die hun javascript hebben uitstaan. Namelijk een <noscript> toevoegen die je linkt naar een site die uileg hoe je je javascript weer werkend kan maken.
 
 ### performance 
 
